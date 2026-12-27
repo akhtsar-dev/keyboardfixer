@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collect | Akhtsar اختصار</title>
+<meta name="description" content="Collect text from pages, files and images with one shortcut, put it in order, and paste it all at once. Free for Mac and Windows.">
+<meta property="og:title" content="Collect | Akhtsar اختصار">
+<meta property="og:description" content="Collect text from pages, files and images with one shortcut, put it in order, and paste it all at once. Free for Mac and Windows.">
+<link rel="icon" href="../img/mark.svg">
+<link rel="apple-touch-icon" href="../img/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/platform.css">
+</head>
+<body class="p-collect">
+
+<header class="wrap navwrap">
+<nav class="nav glass" aria-label="Main">
+  <a class="logo brand" href="../"><svg class="mark" viewBox="0 0 560 560" aria-hidden="true"><rect width="560" height="560" rx="146" fill="#040707"/><path transform="translate(-15.5 26)" fill="#fff" d="M220 71H313.5V193C313.5 239.5 275 278.5 227 278.5H103L202.5 179.5C208 174 204 165 196 165H173C165.5 165 161.8 157.5 165.5 152ZM266 437V314C266 266 301.5 230 348 230H488.5L380 338.5C374.5 344 378.5 352.5 386 352.5H408C416 352.5 418.8 360 415 366L367.5 437Z"/></svg><span data-l="en">Akhtsar</span><span data-l="ar">اختصار</span></a>
+  <div class="links">
+    <a href="#features"><span data-l="en">Features</span><span data-l="ar">المميزات</span></a>
+    <a href="#how"><span data-l="en">How it Works</span><span data-l="ar">إزاي بيشتغل</span></a>
+    <a href="#support"><span data-l="en">Support</span><span data-l="ar">المساعدة</span></a>
+  </div>
+  <button class="lang" id="lang" type="button" aria-label="Language"><i class="fa-solid fa-globe"></i><span id="lang-t">عربي</span></button>
+  <a class="cta" href="#download"><span data-l="en">Download Now</span><span data-l="ar">حمّل الآن</span></a>
+</nav>
+</header>
+
+<main>
+<section class="wrap chero" id="top">
+<div>
+  <h1 dir="ltr">Collect</h1>
+  <h2><span data-l="en">Collect from everywhere. Paste once.</span><span data-l="ar">اجمع من كل حتة، والصق مرة واحدة.</span></h2>
+  <p class="lead"><span data-l="en">Copying from ten places means ten trips to your file. Collect keeps every piece in a small list while you browse, reads the text inside images, and pastes everything in your order.</span><span data-l="ar">النسخ من عشر أماكن معناه عشر مشاوير لملفك. Collect بيشيل كل حتة في قايمة صغيرة وإنت بتتصفح، وبيقرا الكلام اللي جوه الصور، ويلصق الكل بترتيبك.</span></p>
+  <div class="btns"><a class="btn dark" href="https://github.com/akhtsar-dev/collect-releases/releases/latest/download/Collect-mac.zip"><i class="fa-brands fa-apple"></i><span data-l="en">Download for macOS</span><span data-l="ar">حمّل للماك</span></a><a class="btn light" href="https://github.com/akhtsar-dev/collect-releases/releases/latest/download/Collect.exe"><i class="fa-brands fa-windows" style="color:#1f6fd0"></i><span data-l="en">Download for Windows</span><span data-l="ar">حمّل لويندوز</span></a></div>
+  <p class="note"><span data-l="en">Free for Mac and Windows</span><span data-l="ar">مجاني للماك وويندوز</span></p>
+</div>
+<div class="try glass">
+  <p class="sub"><span data-l="en">Try it: click a piece to collect it, drag to reorder, then paste.</span><span data-l="ar">جرّب: دوس على أي حتة تتجمع، اسحب عشان ترتّب، وبعدين الصق.</span></p>
+  <div class="srcs" id="srcs"></div>
+  <div class="plist"><div class="phead" id="phead"></div><ul id="plist"></ul>
+    <div class="pbtns"><button type="button" id="ppaste"><span data-l="en">Paste all</span><span data-l="ar">الصق الكل</span></button><button type="button" id="pclear"><span data-l="en">Clear</span><span data-l="ar">امسح الكل</span></button></div></div>
+  <div class="pout" id="pout" dir="auto" aria-live="polite"></div>
+</div>
+</section>
+
+<section class="wrap how" id="how">
+<h2 class="sec-h"><span data-l="en">How it works</span><span data-l="ar">إزاي بيشتغل</span></h2>
+<div class="steps">
+  <div class="step glass"><h3><span data-l="en">Collect</span><span data-l="ar">اجمع</span></h3><p><span data-l="en">Select any text and press the shortcut. If nothing is selected, draw a box around text in an image or video.</span><span data-l="ar">حدّد أي كلام واضغط الاختصار. ولو مفيش تحديد، ارسم مربع حوالين الكلام اللي في صورة أو فيديو.</span></p><div class="both"><i class="fa-brands fa-windows" title="Windows"></i><span class="kbds inline"><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>C</kbd></span></div><div class="both"><i class="fa-brands fa-apple" title="Mac"></i><span class="kbds inline"><kbd>⌘</kbd><kbd>⌥</kbd><kbd>C</kbd></span></div></div>
+  <div class="step glass"><h3><span data-l="en">Put it in order</span><span data-l="ar">رتّب</span></h3><p><span data-l="en">Drag any piece to its place in the list. Double-click to fix a word, or press ✕ to drop it.</span><span data-l="ar">اسحب أي حتة لمكانها في القايمة. دوس مرتين عشان تعدّل كلمة، أو ✕ عشان تشيلها.</span></p></div>
+  <div class="step glass"><h3><span data-l="en">Paste all</span><span data-l="ar">الصق الكل</span></h3><p><span data-l="en">Go to your file and press the shortcut. Everything lands in your order.</span><span data-l="ar">روح لملفك واضغط الاختصار، والكل ينزل بترتيبك.</span></p><div class="both"><i class="fa-brands fa-windows" title="Windows"></i><span class="kbds inline"><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>V</kbd></span></div><div class="both"><i class="fa-brands fa-apple" title="Mac"></i><span class="kbds inline"><kbd>⌘</kbd><kbd>⌥</kbd><kbd>V</kbd></span></div></div>
+</div>
+</section>
+
+<section class="wrap feat" id="features">
+<h2 class="sec-h"><span data-l="en">Built for research and long copying</span><span data-l="ar">للبحث والنسخ الكتير</span></h2>
+<div class="grid">
+  <div class="card glass"><div class="ic"><i class="fa-solid fa-image"></i></div><h3><span data-l="en">Reads images</span><span data-l="ar">بيقرا الصور</span></h3><p><span data-l="en">Arabic and English text from images, scanned PDFs and paused videos.</span><span data-l="ar">كلام عربي وإنجليزي من الصور وملفات PDF المصورة والفيديو وهو واقف.</span></p></div>
+  <div class="card glass"><div class="ic"><i class="fa-solid fa-quote-right"></i></div><h3><span data-l="en">Remembers the source</span><span data-l="ar">فاكر المصدر</span></h3><p><span data-l="en">Each piece can carry the name of the page or file it came from. Turn it off when you do not need it.</span><span data-l="ar">كل حتة ممكن يبقى معاها اسم الصفحة أو الملف اللي جت منه. وتقدر تقفله لو مش محتاجه.</span></p></div>
+  <div class="card glass"><div class="ic"><i class="fa-solid fa-floppy-disk"></i></div><h3><span data-l="en">Keeps your list</span><span data-l="ar">بيحفظ القايمة</span></h3><p><span data-l="en">Close it or restart your computer, and the list is still there.</span><span data-l="ar">اقفله أو اعمل ريستارت، وهتلاقي القايمة زي ما هي.</span></p></div>
+  <div class="card glass"><div class="ic"><i class="fa-solid fa-rotate-left"></i></div><h3><span data-l="en">Undo</span><span data-l="ar">تراجع</span></h3><p><span data-l="en">Removed something by mistake? Bring it back with one click.</span><span data-l="ar">شلت حاجة بالغلط؟ رجّعها بضغطة.</span></p></div>
+  <div class="card glass"><div class="ic"><i class="fa-solid fa-lock"></i></div><h3><span data-l="en">Stays on your computer</span><span data-l="ar">على جهازك بس</span></h3><p><span data-l="en">Text and images are read on your computer and are never sent anywhere.</span><span data-l="ar">الكلام والصور بيتقروا على جهازك ومابيتبعتوش لأي مكان.</span></p></div>
+  <div class="card glass"><div class="ic"><i class="fa-solid fa-rotate"></i></div><h3><span data-l="en">Easy updates</span><span data-l="ar">تحديث سهل</span></h3><p><span data-l="en">It tells you when there is a new version, and installs it when you choose.</span><span data-l="ar">بيقولك لما تنزل نسخة جديدة، وبيثبّتها لما تختار.</span></p></div>
+</div>
+</section>
+
+<section class="wrap dlsec" id="download">
+<h2 class="sec-h"><span data-l="en">Download and install</span><span data-l="ar">التحميل والتثبيت</span></h2>
+<div class="cols">
+  <div class="col glass">
+    <h3><i class="fa-brands fa-apple"></i> macOS</h3>
+    <ol>
+      <li><span data-l="en">Unzip the file and move <bdi dir="ltr">Collect</bdi> into Applications.</span><span data-l="ar">فك ضغط الملف وحط <bdi dir="ltr">Collect</bdi> في فولدر Applications.</span></li>
+      <li><span data-l="en">Right-click it and choose <bdi dir="ltr">Open</bdi>, then <bdi dir="ltr">Open</bdi>. On macOS 15 or later, use <bdi dir="ltr">Privacy &amp; Security → Open Anyway</bdi>.</span><span data-l="ar">دوس عليه كليك يمين واختار <bdi dir="ltr">Open</bdi> ثم <bdi dir="ltr">Open</bdi>. في macOS 15 والأحدث من <bdi dir="ltr">Privacy &amp; Security → Open Anyway</bdi>.</span></li>
+      <li><span data-l="en">Turn on <bdi dir="ltr">Accessibility</bdi> and <bdi dir="ltr">Input Monitoring</bdi> for the shortcuts, and <bdi dir="ltr">Screen Recording</bdi> to read images.</span><span data-l="ar">فعّل <bdi dir="ltr">Accessibility</bdi> و<bdi dir="ltr">Input Monitoring</bdi> عشان الاختصارات، و<bdi dir="ltr">Screen Recording</bdi> عشان القراءة من الصور.</span></li>
+    </ol>
+    <a class="btn dark" href="https://github.com/akhtsar-dev/collect-releases/releases/latest/download/Collect-mac.zip"><i class="fa-brands fa-apple"></i><span data-l="en">Download for macOS</span><span data-l="ar">حمّل للماك</span></a>
+    <p class="fine"><span data-l="en">macOS 11 or later. Macs with Apple chips need Rosetta.</span><span data-l="ar">macOS 11 أو أحدث. أجهزة M1 والأحدث محتاجة Rosetta.</span></p>
+  </div>
+  <div class="col glass">
+    <h3><i class="fa-brands fa-windows" style="color:#1f6fd0"></i> Windows</h3>
+    <ol>
+      <li><span data-l="en">Put <bdi dir="ltr">Collect.exe</bdi> in a permanent folder such as Documents and run it.</span><span data-l="ar">حط <bdi dir="ltr">Collect.exe</bdi> في فولدر ثابت زي Documents، وشغّله.</span></li>
+      <li><span data-l="en">If <bdi dir="ltr">Windows protected your PC</bdi> appears, click <bdi dir="ltr">More info</bdi>, then <bdi dir="ltr">Run anyway</bdi>.</span><span data-l="ar">لو ظهر <bdi dir="ltr">Windows protected your PC</bdi>، دوس <bdi dir="ltr">More info</bdi> ثم <bdi dir="ltr">Run anyway</bdi>.</span></li>
+      <li><span data-l="en">The icon appears next to the clock.</span><span data-l="ar">الأيقونة بتظهر جنب الساعة.</span></li>
+    </ol>
+    <a class="btn light" href="https://github.com/akhtsar-dev/collect-releases/releases/latest/download/Collect.exe"><i class="fa-brands fa-windows" style="color:#1f6fd0"></i><span data-l="en">Download for Windows</span><span data-l="ar">حمّل لويندوز</span></a>
+  </div>
+</div>
+<p class="fine"><span data-l="en">The app isn’t signed by a company yet, which is why macOS and Windows show those warnings. They only appear the first time.</span><span data-l="ar">البرنامج لسه مش موقّع من شركة، علشان كده ماك وويندوز بيظهروا التحذيرات دي. وبتظهر أول مرة بس.</span></p>
+</section>
+
+<section class="wrap faq" id="support">
+<h2 class="sec-h"><span data-l="en">Support</span><span data-l="ar">المساعدة</span></h2>
+<div class="qs">
+  <details class="glass"><summary><span data-l="en">The text from an image has mistakes</span><span data-l="ar">الكلام اللي جه من الصورة فيه غلطات</span></summary><p><span data-l="en">Zoom in before you select, and select only the text. Always check numbers and names, then double-click the piece to fix it.</span><span data-l="ar">كبّر الصورة قبل ما تحدد، وحدد الكلام بس. وراجع الأرقام والأسماء دايمًا، ودوس مرتين على الحتة عشان تعدّلها.</span></p></details>
+  <details class="glass"><summary><span data-l="en">The shortcuts do nothing on Mac</span><span data-l="ar">الاختصارات مش شغالة على الماك</span></summary><p><span data-l="en">Turn on <bdi dir="ltr">Accessibility</bdi> and <bdi dir="ltr">Input Monitoring</bdi> for Collect in <bdi dir="ltr">Privacy &amp; Security</bdi>, then quit and reopen it.</span><span data-l="ar">فعّل <bdi dir="ltr">Accessibility</bdi> و<bdi dir="ltr">Input Monitoring</bdi> لـ Collect من <bdi dir="ltr">Privacy &amp; Security</bdi>، وبعدين اقفله وافتحه تاني.</span></p></details>
+  <details class="glass"><summary><span data-l="en">Does it read handwriting?</span><span data-l="ar">بيقرا خط الإيد؟</span></summary><p><span data-l="en">No, it is made for printed text in Arabic and English.</span><span data-l="ar">لأ، معمول للكلام المطبوع بالعربي والإنجليزي.</span></p></details>
+  <details class="glass"><summary><span data-l="en">How do I update?</span><span data-l="ar">أحدّث إزاي؟</span></summary><p><span data-l="en">Click the Collect icon (menu bar on Mac, next to the clock on Windows) and choose to check for an update.</span><span data-l="ar">دوس على أيقونة Collect (شريط القوائم على الماك، جنب الساعة على ويندوز) واختار تشوف لو فيه تحديث.</span></p></details>
+  <details class="glass"><summary><span data-l="en">Does it send my text anywhere?</span><span data-l="ar">هل بيبعت كلامي لأي مكان؟</span></summary><p><span data-l="en">No. Everything happens on your computer. It only connects to GitHub to look for updates.</span><span data-l="ar">لأ، كل حاجة بتحصل على جهازك. بيتصل بـ GitHub بس عشان يشوف التحديثات.</span></p></details>
+</div>
+</section>
+</main>
+
+<footer class="wrap foot" id="contact">
+  <div class="contact glass">
+    <h3><span data-l="en">Need help?</span><span data-l="ar">محتاج مساعدة؟</span></h3>
+    <p><span data-l="en">Message us on WhatsApp or email and we will get back to you.</span><span data-l="ar">ابعتلنا على واتساب أو إيميل وهنرد عليك.</span></p>
+    <div class="btns">
+      <a class="btn dark" href="https://wa.me/201080512314" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i><bdi dir="ltr">01080512314</bdi></a>
+      <a class="btn light" href="mailto:akhtsar.00@gmail.com"><i class="fa-solid fa-envelope"></i><bdi dir="ltr">akhtsar.00@gmail.com</bdi></a>
+    </div>
+  </div>
+  <div class="social">
+    <a href="https://www.instagram.com/akhtsar1/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    <a href="https://www.tiktok.com/@akhtsar2" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+    <a href="https://wa.me/201080512314" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+    <a href="mailto:akhtsar.00@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+  </div>
+  <p class="fine">Collect <span data-l="en">is one of Akhtsar's tools</span><span data-l="ar">من أدوات اختصار</span></p>
+</footer>
+
+<script src="../js/site.js"></script>
+<script src="../js/collect.js"></script>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "446a7ef21ae04d099e912e4df7bcba25"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -52,14 +52,4 @@ $("copy").addEventListener("click", async ()=>{
   try{ await navigator.clipboard.writeText(out.textContent); $("copy").textContent = "✓"; setTimeout(()=>{ $("copy").innerHTML = o; }, 1200); }catch(e){}
 });
 
-function setLang(l){
-  document.documentElement.lang = l;
-  document.documentElement.dir = l==="ar" ? "rtl" : "ltr";
-  $("lang-t").textContent = l==="ar" ? "EN" : "عربي";
-  try{ localStorage.setItem("kf-lang", l); }catch(e){}
-}
-$("lang").addEventListener("click", ()=>setLang(document.documentElement.lang==="ar" ? "en" : "ar"));
-let start = "en";
-try{ start = localStorage.getItem("kf-lang") || ((navigator.language||"").toLowerCase().startsWith("ar") ? "ar" : "en"); }catch(e){}
-if(start==="ar") setLang("ar");
 render();

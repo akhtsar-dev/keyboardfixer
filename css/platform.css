@@ -1,0 +1,83 @@
+/* المنصة وصفحة Collect. الفكرة: الخطوات الطويلة بتتشطب ويفضل الاختصار */
+.mark{width:42px;height:42px;display:block;flex:none}
+.brand{font-size:23px;font-weight:700}
+@media (max-width:420px){html .logo.brand span[data-l]{display:inline}html[lang=ar] .logo.brand [data-l=en],html[lang=en] .logo.brand [data-l=ar]{display:none}}
+.kbds.inline{display:inline-flex;margin:0;flex-wrap:nowrap}
+.foot .fine{margin:0 auto}
+.cols+.fine,.col .btn+.fine{margin-top:16px}
+@media (max-width:480px){.nav{gap:8px;padding:10px}.brand{gap:8px;font-size:20px}.mark{width:36px;height:36px}.lang{padding:6px}.nav .cta{font-size:14px;padding:9px 12px}}
+
+.phero{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding-top:72px;padding-bottom:88px}
+.phero h1{font-size:clamp(42px,5.4vw,66px);font-weight:700;line-height:1.16;letter-spacing:-.02em}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{letter-spacing:0}
+.phero .lead,.chero .lead{margin-top:20px;color:var(--mute);font-size:18px;max-width:32em}
+.cut{border-radius:26px;padding:24px 28px 28px}
+.cut .layout{display:flex;margin:0}
+.cut{position:relative}
+.cut input{position:absolute;opacity:0;pointer-events:none}
+.cut .layout label{flex:1;padding:8px 10px;line-height:1.4;font-size:15px;text-align:center;border-radius:9px;color:var(--mute);cursor:pointer;display:grid;place-items:center}
+#r-kf:checked~.layout [for=r-kf],#r-co:checked~.layout [for=r-co]{background:var(--ink);color:#fff}
+#r-kf:focus-visible~.layout [for=r-kf],#r-co:focus-visible~.layout [for=r-co]{outline:2px solid var(--red);outline-offset:3px}
+#r-kf:checked~#cut-co,#r-co:checked~#cut-kf{display:none}
+.way ol{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:14px;font-size:20px;line-height:1.5}
+.way li span{background:linear-gradient(var(--red),var(--red)) no-repeat 0 56%/100% 2px;color:var(--mute)}
+html[lang=ar] .way li>span{background-position-x:100%}
+.way li>span>span{background:none}
+.short{margin-top:24px;padding-top:22px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;font-family:var(--display);font-size:20px}
+.short b{font-weight:600}
+.short kbd{font-size:19px;padding:6px 14px;border-radius:10px;border-bottom-width:4px}
+@media (prefers-reduced-motion:no-preference){
+  .way li>span{animation:strike .4s cubic-bezier(.6,0,.2,1) both}
+  .way li:nth-child(1)>span{animation-delay:.5s}.way li:nth-child(2)>span{animation-delay:.75s}
+  .way li:nth-child(3)>span{animation-delay:1s}.way li:nth-child(4)>span{animation-delay:1.25s}
+  .way .short kbd{animation:press .35s 1.75s ease-out both}
+}
+@keyframes strike{from{background-size:0 2px;color:var(--ink)}}
+@keyframes press{0%{transform:none}40%{transform:translateY(3px);border-bottom-width:2px}100%{transform:none}}
+
+.tools{padding-top:40px;padding-bottom:88px}
+.tool{display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:center;border-radius:28px;padding:30px 34px;margin-top:20px;text-decoration:none}
+.tools .sec-h+.tool{margin-top:30px}
+.tool img{width:104px;height:104px;border-radius:26px;display:block}
+.tool h3{font-size:30px;font-weight:700;text-align:start}
+html[lang=ar] .tool h3,html[lang=ar] .chero h1{text-align:right}
+.tool p{color:var(--mute);font-size:18px;margin-top:6px;max-width:34em}
+.tool .go{font-family:var(--display);font-weight:500;color:#fff;background:linear-gradient(#2b2f38,#14161b);border-radius:12px;padding:11px 20px;white-space:nowrap}
+.tool:hover .go{background:var(--red)}
+@media (max-width:860px){.phero{grid-template-columns:1fr;gap:36px;padding-top:40px;padding-bottom:56px}
+.tool{grid-template-columns:auto 1fr;gap:18px;padding:24px 22px}.tool img{width:72px;height:72px;border-radius:18px}.tool div{display:contents}.tool p,.tool .go{grid-column:1/-1;margin:0}.tool .go{text-align:center}.tool h3{font-size:25px}}
+@media (max-width:480px){.cut{padding:18px 18px 22px}.way ol{font-size:18px}}
+
+/* Collect: ألوان البرنامج نفسه */
+.p-collect{--red:#0c8174;--red-deep:#0b5f56}
+.chero{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center;padding-top:52px;padding-bottom:64px}
+.chero h1{font-size:clamp(48px,6.4vw,84px);font-weight:700;line-height:1.05}
+.chero h2{font-size:clamp(22px,3vw,31px);font-weight:600;margin-top:16px}
+.chero .btn{font-size:17px;padding:13px 20px}
+.try{border-radius:26px;padding:22px}
+.try .sub{color:var(--mute);font-size:15px}
+.srcs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.src{font:inherit;font-size:15px;line-height:1.5;text-align:start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;color:var(--ink)}
+.src small{display:block;color:var(--mute);font-size:12.5px}
+.src:hover{border-color:var(--red)}
+.src:disabled{opacity:.45;cursor:default;border-color:var(--line)}
+.src.img{background:#14201f;color:#f5efe0;font-family:var(--display)}
+.src.img small{color:#9db3af}
+.plist{margin-top:14px;background:#14201f;color:#f5efe0;border-radius:14px;padding:12px}
+.phead{font-weight:600;font-size:15px;padding:0 4px}
+.plist ul{list-style:none;margin:10px 0;padding:0;display:grid;gap:5px;min-height:46px}
+.plist li{display:flex;align-items:center;gap:10px;background:#1e2e2c;border:1px solid transparent;border-radius:8px;padding:5px 10px;font-size:14.5px;cursor:grab;touch-action:none;user-select:none}
+.plist li.lift{background:#2b4744;border-color:#2fc4b2;cursor:grabbing}
+.plist li b{color:#2fc4b2;font-weight:500;min-width:1em}
+.plist li span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.plist button{font:inherit;font-size:14px;background:#1e2e2c;color:inherit;border:0;border-radius:8px;padding:6px 14px;cursor:pointer}
+.plist li button{background:none;color:#9db3af;padding:4px 8px}
+.plist button:hover{background:#2b4744}
+.plist button:disabled{opacity:.4;cursor:default}
+.plist #ppaste:not(:disabled){background:#2fc4b2;color:#0d1a18;font-weight:600}
+.pbtns{display:flex;gap:8px}
+.pout{margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-height:112px;font-size:15px;line-height:1.75;white-space:pre-line}
+.pout.empty{color:var(--mute)}
+.both{display:flex;align-items:center;gap:10px;margin-top:12px;color:var(--mute)}.both i{width:18px;text-align:center}
+@media (max-width:920px){.chero{grid-template-columns:1fr;padding-top:32px}}
+@media (max-width:380px){.nav{gap:4px}.nav .lang i{display:none}.brand{font-size:18px}.nav .cta{font-size:13px;padding:9px 10px}}
