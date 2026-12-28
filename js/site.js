@@ -3,6 +3,7 @@ function setLang(l){
   document.documentElement.lang = l;
   document.documentElement.dir = l==="ar" ? "rtl" : "ltr";
   document.getElementById("lang-t").textContent = l==="ar" ? "EN" : "عربي";
+  document.querySelectorAll("video").forEach(v=>v.pause());
   try{ localStorage.setItem("kf-lang", l); }catch(e){}
 }
 document.getElementById("lang").addEventListener("click", ()=>setLang(document.documentElement.lang==="ar" ? "en" : "ar"));
