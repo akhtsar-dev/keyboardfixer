@@ -53,6 +53,12 @@ html[lang=ar] .tool h3,html[lang=ar] .chero h1{text-align:right}
 .tool{grid-template-columns:auto 1fr;gap:18px;padding:24px 22px}.tool img{width:72px;height:72px;border-radius:18px}.tool div{display:contents}.tool p,.tool .go{grid-column:1/-1;margin:0}.tool .go{text-align:center}.tool h3{font-size:25px}}
 @media (max-width:480px){.cut{padding:18px 18px 22px}.way ol{font-size:18px}}
 
+/* رقم النسخة */
+.ver bdi{font-family:var(--mono);font-size:.93em;color:var(--ink)}
+.note+.ver{margin-top:4px}
+.tool .ver{font-size:15px}
+.col h3 .ver{margin-inline-start:auto;font-family:var(--body);font-size:15px;font-weight:400;color:var(--mute)}
+
 /* عن اختصار */
 .us{padding-bottom:88px;scroll-margin-top:110px}
 .usbox{border-radius:28px;padding:44px 40px;display:grid;grid-template-columns:1fr 1.25fr;gap:48px}
